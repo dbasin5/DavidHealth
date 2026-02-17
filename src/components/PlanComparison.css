@@ -1,0 +1,136 @@
+.plan-comparison {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.comparison-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-header h2 {
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.comparison-table-container {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+  margin-bottom: 2rem;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.comparison-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.comparison-table th {
+  padding: 1.5rem 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.comparison-table .field-label {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #555;
+  width: 200px;
+  position: sticky;
+  left: 0;
+}
+
+.comparison-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.comparison-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.plan-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.plan-column {
+  min-width: 250px;
+}
+
+.best-value {
+  background: #d4edda !important;
+  font-weight: bold;
+  color: #155724;
+}
+
+.comparison-summary {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.comparison-summary h3 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.summary-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.summary-card h4 {
+  flex-grow: 1;
+  color: #333;
+  align-items: center;
+  display: flex;
+  /* margin-bottom: 1rem; */
+  font-size: 1.1rem;
+  flex-shrink: 0;
+
+}
+
+.summary-items {
+  /* flex-grow: 1; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.summary-item {
+  margin-bottom: 0.75rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.summary-item:last-child {
+  margin-bottom: 0;
+}
